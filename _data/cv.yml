@@ -1,0 +1,99 @@
+cv:
+  name: Mohammad Areeb Uddin
+  label: B.Tech CSE (Artificial Intelligence) · Computer Vision and VLMs
+  email: mohammadareeb411@gmail.com
+  location: New Delhi, India
+  website: https://areeb-08.github.io
+  summary: Final-year AI student who likes finding out why a model is right or wrong. I work on vision-language models, Vision Transformers and medical imaging, and I care about results that hold up, with multi-seed runs, leakage checks and honest negative findings.
+
+  social_networks:
+    - network: GitHub
+      username: AREEB-08
+    - network: LinkedIn
+      username: mohammad-areeb-uddin
+
+  sections:
+    Research interests:
+      - bullet: "Vision-language models (VLMs) and their hallucinations, AI agents, Vision Transformers and hybrid CNN–Transformer models, and computer vision for medical imaging."
+
+    Education:
+      - institution: Jamia Hamdard (Deemed to be University)
+        location: New Delhi, India
+        url: https://jamiahamdard.edu/
+        area: Computer Science and Engineering (Artificial Intelligence)
+        studyType: B.Tech
+        start_date: 2023-08
+        end_date: 2027-02
+        highlights:
+          - "CGPA: 8.18/10 after six semesters, rising every semester (SGPA 7.78 to 8.48)"
+          - "Relevant coursework: Machine Learning, Mathematics for ML and AI, Probability and Statistics for AI, Data Structures and Algorithms, Design and Analysis of Algorithms, Soft Computing, Speech and NLP, Multi-Agent Systems, Data Analytics"
+
+    Publications:
+      - title: "What Post-Training Suppresses and What Persists: A Controlled Study of Anti-Muslim Bias Across LLM Development Stages"
+        summary: "**Mohammad Areeb Uddin**, Mohd Ahmed, Naved Alam, MA Mujeeb Nouman (first author)"
+        publisher: 7th Muslims in ML (MusIML) Workshop at NeurIPS 2026, Sydney (accepted, poster)
+        date: 2026-10
+      - title: "Explainable Brain Tumor Classification Using InceptionV3 With CBAM: A Multi-Seed Controlled Ablation and Mask-Based XAI Evaluation on BRISC2025"
+        summary: "**Mohammad Areeb Uddin**, MA Mujeeb Nouman, Naved Alam, Mohd Ahmed (first author)"
+        publisher: AISummit 2026, Bennett University (accepted and presented, to appear in IEEE Xplore)
+        date: 2026-10
+      - title: "Artificial Intelligence in Education: Empowerment or Cognitive Dependency? A Critical Analysis"
+        summary: "**Mohammad Areeb Uddin** (sole author)"
+        publisher: Journal of Artificial Intelligence Research & Advances, Vol. 13, Issue 3 (published)
+        date: 2026
+      - title: "From Moses to Multi-Agent Systems: A Paradigm Shift in Machine Translation"
+        summary: "Corresponding author"
+        publisher: 7th Muslims in ML (MusIML) Workshop at NeurIPS 2026 (published)
+        date: 2026
+      - title: "Paper at CARES 2027, NIT Goa"
+        summary: "Corresponding author"
+        publisher: CARES 2027 (IEEE), NIT Goa (accepted)
+        date: 2027
+      - title: "Paper at ICogSys 2026"
+        summary: "Corresponding author"
+        publisher: ICogSys 2026 (Springer LNNS) (accepted and presented)
+        date: 2026
+
+    Projects:
+      - name: "Zoro: Runtime Integrity Gateway for AI-Agent (MCP) Tools"
+        summary: "ETHGlobal Mumbai (team, Nov 2026). Owned the AI-agent and MCP side: tool fingerprinting, 12 rules, version diffs and a two-model LLM review that decodes hidden instructions."
+        url: https://zoro-mcp-guard.vercel.app/
+      - name: "Pixal: Local-First Photo Manager"
+        summary: "Microsoft Store, 200+ downloads (Oct 2026). Built the computer-vision and VLM side: on-device face grouping and search, tested on 400,000+ photos and videos."
+        url: https://pixal.caspx.in/
+      - name: "End-to-End MLOps Pipeline"
+        summary: "DVC, MLflow, DagsHub, GitHub Actions, Docker and AWS EC2: from data ingestion to a deployed model on every change."
+        url: https://github.com/AREEB-08/3-ml-ops-mini-project
+      - name: "Gurugram Property Price Predictor"
+        summary: "Selenium-scraped listings; XGBoost won a cross-validated comparison (R² 0.90, MAE 0.45); live on Hugging Face Spaces."
+        url: https://huggingface.co/spaces/AREEB-08/gurugram-property-predictor
+
+    Skills:
+      - name: Vision-language models
+        keywords: [LLaVA-style VLMs, CLIP, SigLIP, DINOv2, I-JEPA encoders, linear probing, object hallucination, multi-agent verification]
+      - name: Vision Transformers and CNNs
+        keywords: [ViT, hybrid CNN–Transformer models, InceptionV3, ConvNeXt, EfficientNetV2, CBAM, transfer learning, medical image classification]
+      - name: LLMs and agents
+        keywords: [continued pre-training, instruction and safety tuning, RAG, LangChain, LangGraph, ReAct-style tool use, Model Context Protocol (MCP)]
+      - name: Explainable AI
+        keywords: [Grad-CAM, Score-CAM, SHAP, LIME, mask-based evaluation (IoU, pointing game)]
+      - name: Research methods
+        keywords: [ablation studies, multi-seed experiments, statistical testing, bootstrap intervals, leakage-aware data splitting]
+      - name: Programming
+        keywords: [Python, SQL, Java, C, TypeScript, PyTorch, TensorFlow, Hugging Face Transformers, scikit-learn, XGBoost, OpenCV]
+      - name: Deployment and MLOps
+        keywords: [DVC, MLflow, DagsHub, Docker, GitHub Actions, AWS EC2, FastAPI, Streamlit, Hugging Face Spaces]
+
+    Awards:
+      - title: "Hackathons"
+        summary: "Six hackathons, including ETHGlobal Mumbai (Zoro) and Monad Blitz at Devcon Mumbai (Realm Raiders, an AI-agent strategy game on the Monad testnet)."
+
+    Certificates:
+      - name: Machine Learning Specialization (Andrew Ng)
+        issuer: DeepLearning.AI and Stanford Online, Coursera
+        date: 2024
+      - name: FastAPI for Machine Learning
+        issuer: CampusX
+        date: 2025
+      - name: Generative AI using Open-Source LLMs
+        issuer: CampusX
